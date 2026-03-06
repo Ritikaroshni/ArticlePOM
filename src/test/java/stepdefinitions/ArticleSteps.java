@@ -10,8 +10,8 @@ import java.util.Map;
 
 public class ArticleSteps extends TestBase {
 
-    LoginPage loginPage;
-    NewArticlePage newArticlePage;
+    LogPage loginPage;
+    NewPage newArticlePage;
     ArticleDetailsPage articleDetailsPage;
 
     String dynamicTitle;   // store generated title
@@ -27,8 +27,8 @@ public class ArticleSteps extends TestBase {
 
         openUrl("https://conduit-realworld-example-app.fly.dev/#/login");
 
-        loginPage = new LoginPage(driver);
-        newArticlePage = new NewArticlePage(driver);
+        loginPage = new LogPage(driver);
+        newArticlePage = new NewPage(driver);
         articleDetailsPage = new ArticleDetailsPage(driver);
     }
 

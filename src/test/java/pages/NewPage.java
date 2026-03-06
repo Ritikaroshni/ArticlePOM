@@ -4,7 +4,7 @@ import org.openqa.selenium.*;
 import org.openqa.selenium.support.ui.*;
 import java.time.Duration;
 
-public class NewArticlePage {
+public class NewPage {
 
     WebDriver driver;
     WebDriverWait wait;
@@ -15,7 +15,7 @@ public class NewArticlePage {
     By body = By.cssSelector("textarea[placeholder='Write your article (in markdown)']");
     By publishBtn = By.xpath("//button[normalize-space()='Publish Article']");
 
-    public NewArticlePage(WebDriver driver) {
+    public NewPage(WebDriver driver) {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(20));
     }

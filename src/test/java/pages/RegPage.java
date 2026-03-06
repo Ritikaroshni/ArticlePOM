@@ -4,7 +4,7 @@ import org.openqa.selenium.*;
 import org.openqa.selenium.support.ui.*;
 import java.time.Duration;
 
-public class RegisterPage {
+public class RegPage {
 
     WebDriver driver;
     WebDriverWait wait;
@@ -14,7 +14,7 @@ public class RegisterPage {
     By password = By.cssSelector("input[placeholder='Password']");
     By signUpBtn = By.xpath("//button[text()='Sign up']");
 
-    public RegisterPage(WebDriver driver) {
+    public RegPage(WebDriver driver) {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(20));
     }

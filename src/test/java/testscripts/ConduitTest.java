@@ -2,14 +2,14 @@ package testscripts;
 
 import org.testng.annotations.*;
 import base.TestBase;
-import pages.LoginPage;
-import pages.NewArticlePage;
+import pages.LogPage;
+import pages.NewPage;
 import pages.ArticleDetailsPage;
 
 public class ConduitTest extends TestBase {
 
-    LoginPage loginPage;
-    NewArticlePage newArticlePage;
+    LogPage loginPage;
+    NewPage newArticlePage;
     ArticleDetailsPage articleDetailsPage;
 
     @BeforeMethod
@@ -18,8 +18,8 @@ public class ConduitTest extends TestBase {
         launchBrowser();
         openUrl("https://conduit-realworld-example-app.fly.dev/#/login");
 
-        loginPage = new LoginPage(driver);
-        newArticlePage = new NewArticlePage(driver);
+        loginPage = new LogPage(driver);
+        newArticlePage = new NewPage(driver);
         articleDetailsPage = new ArticleDetailsPage(driver);
     }
 
